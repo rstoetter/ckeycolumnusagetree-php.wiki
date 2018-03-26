@@ -10,7 +10,7 @@ rstoetter\ckeycolumnusagetree\cKeyColumnUsageTree
 
 ## description
 
-The class cKeyColumnUsageTree is the main class of the repository \rstoetter\ckeycolumnusagetree.
+The class cKeyColumnUsageTree is the main class of the repository rstoetter/ckeycolumnusagetree-php.
 
 The class represents a sorted collection of the key column usage of a mysql database. The main purpose of the class
 cKeyColumnUsageTree is to determine the dependencies of the tables among each other: The class cKeyColumnUsageTree is able
@@ -89,6 +89,14 @@ if  ( $obj_found !== false ) {
 
 
 
+* [[cKeyColumnUsageTree::CollectAllReferencedTables()]]
+
+
+
+* [[cKeyColumnUsageTree::CollectAllReferencingTables()]]
+
+
+
 * [[cKeyColumnUsageTree::CollectAllSelfReferencingTables()]]
 
 
@@ -142,6 +150,14 @@ if  ( $obj_found !== false ) {
 
 
 * [[cKeyColumnUsageTree::_CollectAllDependencyPaths()]]
+
+
+
+* [[cKeyColumnUsageTree::_CollectAllReferencedTables()]]
+
+
+
+* [[cKeyColumnUsageTree::_CollectAllReferencingTables()]]
 
 
 

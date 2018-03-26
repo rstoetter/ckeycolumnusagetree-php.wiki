@@ -90,6 +90,14 @@ if ( $obj_found !== false ) {
 
 
 
+* [[cKeyColumnUsageTreeNodeData::CollectAllDirectlyReferencedTables()]]
+
+
+
+* [[cKeyColumnUsageTreeNodeData::CollectAllDirectlyReferencingTables()]]
+
+
+
 * [[cKeyColumnUsageTreeNodeData::GetDump()]]
 
 
