@@ -12,11 +12,15 @@ The class cKeyColumnUsageTree represents a sorted collection of the key column u
 ## overview
 
 - The repository consists of
+* The class **[cKeyColumnUsageTree](rstoetter-ckeycolumnusagetree-cKeyColumnUsageTree)** which represents the tree with the key column usage information
+* The class **[cKeyColumnUsageTreeNode](rstoetter-ckeycolumnusagetree-cKeyColumnUsageTreeNode)** which represents a node in the tree
+* The class **[cKeyColumnUsageTreeNodeData](rstoetter-ckeycolumnusagetree-cKeyColumnUsageTreeNodeData)** which represents the data part of a node in the tree
+
 <!---
-  - The class **[<the class name>](<the name of the maintainer>-<the name of the namespace without the maintainer>-<the class name>)** <the description>
+* The class **[<the class name>](<the name of the maintainer>-<the name of the namespace without the maintainer>-<the class name>)** <the description>
   
   ie:
-  - The class **[cBalancedBinaryTreeNode](rstoetter-cbalancedbinarytree-cBalancedBinaryTreeNode)** which represents a node in the tree
+* The class **[cBalancedBinaryTreeNode](rstoetter-cbalancedbinarytree-cBalancedBinaryTreeNode)** which represents a node in the tree
 -->
 
 ## howto
@@ -84,7 +88,7 @@ _____
 
 - If you want to use the repository ckeycolumnusagetree-php in your projects, then use the reference: [[ApiIndex]]
 
-- If you want to use protected methods and member variables by subclassing the classes of ckeycolumnusagetree-php in your projects, then use the reference: [[DevApiIndex]]
+- If you want to use protected methods and member variables by subclassing the classes of the repository ckeycolumnusagetree-php in your projects, then use the reference: [[DevApiIndex]]
 
 _____
 
