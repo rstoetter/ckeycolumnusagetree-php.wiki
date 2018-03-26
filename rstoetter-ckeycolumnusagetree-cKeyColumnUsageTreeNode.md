@@ -55,8 +55,27 @@ if ( $obj_found !== false ) {
 
 
 
+## properties of class cKeyColumnUsageTreeNode
+----------
 
 
 
+-   static  [[cKeyColumnUsageTreeNode::$m_version]]
+
+
+
+## methods of class cKeyColumnUsageTreeNode
+-------
+
+
+* [[cKeyColumnUsageTreeNode::GetDump()]]
+
+
+
+* [[cKeyColumnUsageTreeNode::__construct()]]
+
+
+
+* [[cKeyColumnUsageTreeNode::__toString()]]
 
 

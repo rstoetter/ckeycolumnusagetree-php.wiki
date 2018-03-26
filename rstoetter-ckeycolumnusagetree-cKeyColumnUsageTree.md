@@ -69,6 +69,9 @@ if  ( $obj_found !== false ) {
 -   [[cKeyColumnUsageTree::$m_obj_ac_key_column_usage]]
 
 
+-   static  [[cKeyColumnUsageTree::$m_version]]
+
+
 
 ## methods of class cKeyColumnUsageTree
 -------
@@ -82,7 +85,35 @@ if  ( $obj_found !== false ) {
 
 
 
+* [[cKeyColumnUsageTree::CollectAllDependencyPaths()]]
+
+
+
+* [[cKeyColumnUsageTree::CollectAllSelfReferencingTables()]]
+
+
+
+* [[cKeyColumnUsageTree::DependsOn()]]
+
+
+
+* [[cKeyColumnUsageTree::DependsOnExt()]]
+
+
+
+* [[cKeyColumnUsageTree::InsertRelation()]]
+
+
+
 * [[cKeyColumnUsageTree::IsPathPart()]]
+
+
+
+* [[cKeyColumnUsageTree::IsReferredDirectlyBy()]]
+
+
+
+* [[cKeyColumnUsageTree::IsSelfReferencingTable()]]
 
 
 
@@ -95,6 +126,10 @@ if  ( $obj_found !== false ) {
 
 
 * [[cKeyColumnUsageTree::PathRegistered()]]
+
+
+
+* [[cKeyColumnUsageTree::RefersDirectlyTo()]]
 
 
 
@@ -119,5 +154,9 @@ if  ( $obj_found !== false ) {
 
 
 * [[cKeyColumnUsageTree::_IsSelfReferencingTable()]]
+
+
+
+* [[cKeyColumnUsageTree::__construct()]]
 
 

@@ -54,8 +54,66 @@ if ( $obj_found !== false ) {
 
 
 
+## properties of class cKeyColumnUsageTreeNodeData
+----------
 
 
 
+-   [[cKeyColumnUsageTreeNodeData::$m_a_referenced_table_objects]]
+
+
+-   [[cKeyColumnUsageTreeNodeData::$m_a_referenced_tables]]
+
+
+-   [[cKeyColumnUsageTreeNodeData::$m_a_referring_table_objects]]
+
+
+-   [[cKeyColumnUsageTreeNodeData::$m_a_referring_tables]]
+
+
+-   [[cKeyColumnUsageTreeNodeData::$m_table_name]]
+
+
+-   static  [[cKeyColumnUsageTreeNodeData::$m_version]]
+
+
+
+## methods of class cKeyColumnUsageTreeNodeData
+-------
+
+
+* [[cKeyColumnUsageTreeNodeData::AddReferredTableName()]]
+
+
+
+* [[cKeyColumnUsageTreeNodeData::AddReferringTableObject()]]
+
+
+
+* [[cKeyColumnUsageTreeNodeData::GetDump()]]
+
+
+
+* [[cKeyColumnUsageTreeNodeData::GetKey()]]
+
+
+
+* [[cKeyColumnUsageTreeNodeData::IsReferredDirectlyBy()]]
+
+
+
+* [[cKeyColumnUsageTreeNodeData::RefersDirectlyTo()]]
+
+
+
+* [[cKeyColumnUsageTreeNodeData::RefersToAnyTable()]]
+
+
+
+* [[cKeyColumnUsageTreeNodeData::__construct()]]
+
+
+
+* [[cKeyColumnUsageTreeNodeData::__toString()]]
 
 
