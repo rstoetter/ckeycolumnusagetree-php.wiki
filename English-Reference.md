@@ -20,7 +20,9 @@ The class cKeyColumnUsageTree represents a sorted collection of the key column u
     **[cKeyColumnUsageTree](pub-rstoetter-ckeycolumnusagetree-cKeyColumnUsageTree)** which implements the key column usage tree
 
   - Helper classes 
+  
     **[cKeyColumnUsageTreeNode](pub-rstoetter-ckeycolumnusagetree-cKeyColumnUsageTreeNode)** which implements a node in the tree
+    
     **[cKeyColumnUsageTreeNodeData](pub-rstoetter-ckeycolumnusagetree-cKeyColumnUsageTreeNodeData)** which implements the data of a tree node
 
 ## The Dev API for developers, who want to add features to the classes or to subclass the classes
@@ -34,7 +36,9 @@ The class cKeyColumnUsageTree represents a sorted collection of the key column u
     **[cKeyColumnUsageTree](dev-rstoetter-ckeycolumnusagetree-cKeyColumnUsageTree)** which implements the key column usage tree
 
   - Helper classes 
+  
     **[cKeyColumnUsageTreeNode](dev-rstoetter-ckeycolumnusagetree-cKeyColumnUsageTreeNode)** which implements a node in the tree
+    
     **[cKeyColumnUsageTreeNodeData](dev-rstoetter-ckeycolumnusagetree-cKeyColumnUsageTreeNodeData)** which implements the data of a tree node
 
 <!---
