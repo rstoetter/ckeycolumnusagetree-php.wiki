@@ -1,1 +1,0 @@
-This wiki page is part of the documentation of the github repository [ckeycolumnusagetree-php](https://github.com/rstoetter/ckeycolumnusagetree-php)
